@@ -1,0 +1,9 @@
+{
+    "version":  "6.1.0",
+    "url":  "https://raw.githubusercontent.com/daniilakimkin1-oss/dogyboost-download/main/DogyBoost.exe",
+    "sha256":  "3A7B16B6AF9AC22967E0409DE164D02B246550E7D5883271D8AF18187A71A3F6",
+    "size":  706048,
+    "notes":  "Вход по ключу DOGYSTILE: один ключ на оба приложения",
+    "date":  "2026-11-25T17:50:03Z",
+    "setup":  "https://raw.githubusercontent.com/daniilakimkin1-oss/dogyboost-download/main/DOGYBOOST-Setup.exe"
+}
