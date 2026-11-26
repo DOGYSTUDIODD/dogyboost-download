@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/daniilakimkin1-oss/dogyboost-download/main/logo.png" width="96" alt="DOGY BOOST">
+  <img src="https://raw.githubusercontent.com/DOGYSTUDIODD/dogyboost-download/main/logo.png" width="96" alt="DOGY BOOST">
 </p>
 
 <h1 align="center">DOGY BOOST</h1>
@@ -7,7 +7,7 @@
 
 ## Скачать
 
-**[⬇ DOGYBOOST-Setup.exe](https://raw.githubusercontent.com/daniilakimkin1-oss/dogyboost-download/main/DOGYBOOST-Setup.exe)**
+**[⬇ DOGYBOOST-Setup.exe](https://raw.githubusercontent.com/DOGYSTUDIODD/dogyboost-download/main/DOGYBOOST-Setup.exe)**
 
 1. Запустите `DOGYBOOST-Setup.exe`
 2. Введите ключ. **Подходит тот же ключ, что и для DOGYSTILE**
