@@ -1,9 +1,9 @@
 {
-    "version":  "6.1.0",
+    "version":  "6.1.1",
     "url":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogyboost-download/main/DogyBoost.exe",
-    "sha256":  "AE7313E2D020862259CBFF5814DB743746FD667587A8DD86B4AD5C51D2D303A8",
-    "size":  706048,
-    "notes":  "Новый адрес загрузок: DOGYSTUDIODD",
-    "date":  "2026-11-26T10:33:59Z",
+    "sha256":  "3C5275219BB46C642CDC5EDE27CB253FDC2420CEB3B260777C89681F97D535DB",
+    "size":  765952,
+    "notes":  "Добавлен настоящий логотип DOGYSTILE в боковой панели вместо буквы D",
+    "date":  "2026-12-01T19:27:43Z",
     "setup":  "https://raw.githubusercontent.com/DOGYSTUDIODD/dogyboost-download/main/DOGYBOOST-Setup.exe"
 }
